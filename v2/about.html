@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — Petique</title>
+  <meta name="description" content="Petique — премиальный груминг-салон для собак и кошек. Стрижка, мытьё, гигиена, комплексный уход.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='11' cy='13' r='5' fill='%23c17f59'/%3E%3Ccircle cx='21' cy='13' r='5' fill='%23c17f59'/%3E%3Cellipse cx='16' cy='22' rx='9' ry='7' fill='%23c17f59'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a href="index.html" class="sidebar__logo">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="11" cy="13" r="5" fill="currentColor"/>
+          <circle cx="21" cy="13" r="5" fill="currentColor"/>
+          <ellipse cx="16" cy="22" rx="9" ry="7" fill="currentColor"/>
+          <circle cx="13" cy="20" r="1.5" fill="#fff"/>
+          <circle cx="19" cy="20" r="1.5" fill="#fff"/>
+          <ellipse cx="16" cy="24" rx="2" ry="1.5" fill="#fff"/>
+        </svg>
+        <span>Petique</span>
+      </a>
+      <nav class="sidebar__nav" aria-label="Основная навигация">
+          <a href="index.html" class="sidebar__link">Главная</a>
+          <a href="services.html" class="sidebar__link">Услуги</a>
+          <a href="prices.html" class="sidebar__link">Цены</a>
+          <a href="gallery.html" class="sidebar__link">Галерея</a>
+          <a href="about.html" class="sidebar__link is-active">О нас</a>
+          <a href="reviews.html" class="sidebar__link">Отзывы</a>
+          <a href="booking.html" class="sidebar__link">Запись</a>
+          <a href="contacts.html" class="sidebar__link">Контакты</a>
+      </nav>
+      <div class="sidebar__footer">
+        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+        <p>Ежедневно 09:00–21:00</p>
+      </div>
+    </aside>
+    <div class="page">
+      <main>
+<section class="advantages" id="about">
+      <div class="container">
+        <div class="advantages__grid">
+          <div class="advantages__content">
+            <p class="section__label">Почему мы</p>
+            <h2 class="section__title">Салон, где питомцев любят и понимают</h2>
+            <p class="advantages__text">Мы создали пространство, в котором каждому животному уделяют максимум внимания. Никакой спешки, никакой агрессии — только терпение, профессионализм и тёплая атмосфера.</p>
+
+            <ul class="advantages__list">
+              <li class="advantages__item reveal">
+                <div>
+                  <h4>Опытные грумеры</h4>
+                  <p>Команда с ветеринарным и зоопсихологическим образованием.</p>
+                </div>
+              </li>
+              <li class="advantages__item reveal">
+                <div>
+                  <h4>Индивидуальный подход</h4>
+                  <p>Подбираем процедуры под характер, возраст и состояние питомца.</p>
+                </div>
+              </li>
+              <li class="advantages__item reveal">
+                <div>
+                  <h4>Безопасная косметика</h4>
+                  <p>Только гипоаллергенные средства без агрессивных ПАВ и парабенов.</p>
+                </div>
+              </li>
+              <li class="advantages__item reveal">
+                <div>
+                  <h4>Бережное отношение</h4>
+                  <p>Работаем без принуждения, используем техники снижения стресса.</p>
+                </div>
+              </li>
+              <li class="advantages__item reveal">
+                <div>
+                  <h4>Комфортная атмосфера</h4>
+                  <p>Просторные кабинеты, мягкое освещение и отдельная зона ожидания.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="advantages__visual reveal">
+            <div class="advantages__image">
+              <img src="../images/service-hygiene.png" alt="Собака в комфортной обстановке салона" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section class="specialists" id="specialists">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__label">Команда</p>
+          <h2 class="section__title">Наши специалисты</h2>
+          <p class="section__subtitle">Профессионалы, которые знают, как найти подход к каждому питомцу.</p>
+        </div>
+
+        <div class="specialists__grid">
+          <article class="specialist-card reveal">
+            <div class="specialist-card__photo">
+              <img src="../images/specialist-anna.jpg" alt="Анна Морозова — главный грумер" loading="lazy">
+            </div>
+            <div class="specialist-card__body">
+              <h3>Анна Морозова</h3>
+              <p class="specialist-card__role">Главный грумер / Основатель</p>
+              <p class="specialist-card__exp">12 лет опыта, сертифицированный мастер по стрижке собак и кошек.</p>
+            </div>
+          </article>
+
+          <article class="specialist-card reveal">
+            <div class="specialist-card__photo">
+              <img src="../images/specialist-ekaterina.jpg" alt="Екатерина Волкова — грумер-кошатник" loading="lazy">
+            </div>
+            <div class="specialist-card__body">
+              <h3>Екатерина Волкова</h3>
+              <p class="specialist-card__role">Грумер-кошатник</p>
+              <p class="specialist-card__exp">8 лет работы с кошками, включая антистресс-груминг пожилых животных.</p>
+            </div>
+          </article>
+
+          <article class="specialist-card reveal">
+            <div class="specialist-card__photo">
+              <img src="../images/specialist-dmitry.jpg" alt="Дмитрий Соколов — грумер по собакам" loading="lazy">
+            </div>
+            <div class="specialist-card__body">
+              <h3>Дмитрий Соколов</h3>
+              <p class="specialist-card__role">Грумер по собакам</p>
+              <p class="specialist-card__exp">Специализация — крупные породы, модельные стрижки и работа со сложным характером.</p>
+            </div>
+          </article>
+
+          <article class="specialist-card reveal">
+            <div class="specialist-card__photo">
+              <img src="../images/specialist-marina.jpg" alt="Марина Козлова — младший грумер" loading="lazy">
+            </div>
+            <div class="specialist-card__body">
+              <h3>Марина Козлова</h3>
+              <p class="specialist-card__role">Младший грумер / SPA-уход</p>
+              <p class="specialist-card__exp">4 года опыта, эксперт по мытью, сушке и уходовым процедурам.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+      </main>
+
+<footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--light">
+          <span class="logo__icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="11" cy="13" r="5" fill="currentColor"/>
+              <circle cx="21" cy="13" r="5" fill="currentColor"/>
+              <ellipse cx="16" cy="22" rx="9" ry="7" fill="currentColor"/>
+              <circle cx="13" cy="20" r="1.5" fill="#fff"/>
+              <circle cx="19" cy="20" r="1.5" fill="#fff"/>
+              <ellipse cx="16" cy="24" rx="2" ry="1.5" fill="#fff"/>
+            </svg>
+          </span>
+          <span class="logo__text">Petique</span>
+        </a>
+        <p>Премиальный груминг-салон для собак и кошек в Москве.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="prices.html">Цены</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="footer__contacts">
+        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p>ул. Большая Дмитровка, 12</p>
+        <p>Ежедневно 09:00–21:00</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 Petique. Все права не защищены. Юзайте</p>
+      <a href="#">Политика конфиденциальности</a>
+    </div>
+  </footer>
+    </div>
+  </div>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Закрыть">×</button>
+    <img class="lightbox__image" src="" alt="Увеличенное фото">
+  </div>
+
+  <script src="vendor/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

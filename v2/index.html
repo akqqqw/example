@@ -3,68 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petique</title>
   <meta name="description" content="Petique — премиальный груминг-салон для собак и кошек. Стрижка, мытьё, гигиена, комплексный уход.">
-  <title>Petique — Modern Minimal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='11' cy='13' r='5' fill='%23c17f59'/%3E%3Ccircle cx='21' cy='13' r='5' fill='%23c17f59'/%3E%3Cellipse cx='16' cy='22' rx='9' ry='7' fill='%23c17f59'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="vendor/leaflet.css">
   <link rel="stylesheet" href="styles.css">
+
 </head>
 <body>
-  <header class="header" id="header">
-    <div class="container header__inner">
-      <a href="#" class="logo" aria-label="Petique — на главную">
-        <span class="logo__icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="11" cy="13" r="5" fill="currentColor"/>
-            <circle cx="21" cy="13" r="5" fill="currentColor"/>
-            <ellipse cx="16" cy="22" rx="9" ry="7" fill="currentColor"/>
-            <circle cx="13" cy="20" r="1.5" fill="#fff"/>
-            <circle cx="19" cy="20" r="1.5" fill="#fff"/>
-            <ellipse cx="16" cy="24" rx="2" ry="1.5" fill="#fff"/>
-          </svg>
-        </span>
-        <span class="logo__text">Petique</span>
+  <div class="layout">
+    <aside class="sidebar">
+      <a href="index.html" class="sidebar__logo">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="11" cy="13" r="5" fill="currentColor"/>
+          <circle cx="21" cy="13" r="5" fill="currentColor"/>
+          <ellipse cx="16" cy="22" rx="9" ry="7" fill="currentColor"/>
+          <circle cx="13" cy="20" r="1.5" fill="#fff"/>
+          <circle cx="19" cy="20" r="1.5" fill="#fff"/>
+          <ellipse cx="16" cy="24" rx="2" ry="1.5" fill="#fff"/>
+        </svg>
+        <span>Petique</span>
       </a>
-
-      <nav class="nav" aria-label="Основная навигация">
-        <a href="#home" class="nav__link">Главная</a>
-        <a href="#services" class="nav__link">Услуги</a>
-        <a href="#prices" class="nav__link">Цены</a>
-        <a href="#gallery" class="nav__link">Галерея</a>
-        <a href="#about" class="nav__link">О нас</a>
-        <a href="#contacts" class="nav__link">Контакты</a>
+      <nav class="sidebar__nav" aria-label="Основная навигация">
+          <a href="index.html" class="sidebar__link is-active">Главная</a>
+          <a href="services.html" class="sidebar__link">Услуги</a>
+          <a href="prices.html" class="sidebar__link">Цены</a>
+          <a href="gallery.html" class="sidebar__link">Галерея</a>
+          <a href="about.html" class="sidebar__link">О нас</a>
+          <a href="reviews.html" class="sidebar__link">Отзывы</a>
+          <a href="booking.html" class="sidebar__link">Запись</a>
+          <a href="contacts.html" class="sidebar__link">Контакты</a>
       </nav>
-
-      <div class="header__actions">
-        <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
-        <a href="#booking" class="btn btn--small">Записаться</a>
+      <div class="sidebar__footer">
+        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+        <p>Ежедневно 09:00–21:00</p>
       </div>
-
-      <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </div>
-
-    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-      <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
-        <a href="#home" class="mobile-menu__link">Главная</a>
-        <a href="#services" class="mobile-menu__link">Услуги</a>
-        <a href="#prices" class="mobile-menu__link">Цены</a>
-        <a href="#gallery" class="mobile-menu__link">Галерея</a>
-        <a href="#about" class="mobile-menu__link">О нас</a>
-        <a href="#contacts" class="mobile-menu__link">Контакты</a>
-      </nav>
-      <a href="#booking" class="btn btn--full">Записаться</a>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
+    </aside>
+    <div class="page">
+      <main>
+<section class="hero" id="home">
       <div class="hero__bg" aria-hidden="true"></div>
       <div class="container hero__inner">
         <div class="hero__content">
@@ -72,8 +52,8 @@
           <h1 class="hero__title">Красота и&nbsp;забота в&nbsp;каждой детали</h1>
           <p class="hero__text">Индивидуальный подход, безопасная косметика и бережные руки грумеров — ваш питомец заслуживает лучшего.</p>
           <div class="hero__actions">
-            <a href="#booking" class="btn">Записаться на процедуру</a>
-            <a href="#services" class="btn btn--outline">Наши услуги</a>
+            <a href="booking.html" class="btn">Записаться на процедуру</a>
+            <a href="services.html" class="btn btn--outline">Наши услуги</a>
           </div>
           <div class="hero__badges">
             <div class="hero__badge">
@@ -110,566 +90,9 @@
         </div>
       </div>
     </section>
+      </main>
 
-    <section class="services" id="services">
-      <div class="container">
-        <div class="section__header">
-          <p class="section__label">Услуги</p>
-          <h2 class="section__title">Забота, которая подходит именно вашему питомцу</h2>
-          <p class="section__subtitle">От комплексного ухода до отдельных процедур — всё для здоровья и красоты шерсти, кожи и когтей.</p>
-        </div>
-
-        <div class="services__grid">
-          <article class="service-card reveal">
-            <div class="service-card__body">
-              <h3>Мытьё и сушка</h3>
-              <p>Подбираем шампунь по типу шерсти и кожи, промываем дважды и наносим кондиционер. Сушим тёплым воздухом без перегрева, расчёсываем и укладываем шерсть.</p>
-              <div class="service-card__meta">
-                <span class="service-card__price">от 1 200 ₽</span>
-                <span class="service-card__time">30–60 мин</span>
-              </div>
-            </div>
-            <div class="service-card__image">
-              <img src="../images/service-bath.png" alt="Собака в ванне — мытьё и сушка" loading="lazy">
-            </div>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-card__body">
-              <h3>Стрижка собак</h3>
-              <p>Модельная или гигиеническая стрижка машинкой и ножницами. Учитываем породу, стандарт или ваши пожелания, прорабатываем лапы, морду, уши и зону под хвостом.</p>
-              <div class="service-card__meta">
-                <span class="service-card__price">от 2 000 ₽</span>
-                <span class="service-card__time">60–120 мин</span>
-              </div>
-            </div>
-            <div class="service-card__image">
-              <img src="../images/service-grooming.png" alt="Стрижка собаки" loading="lazy">
-            </div>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-card__body">
-              <h3>Стрижка кошек</h3>
-              <p>Стрижём длинношёрстных и короткошёрстных кошек, обрабатываем подушечки и когти. Работаем без принуждения, с перерывами на отдых.</p>
-              <div class="service-card__meta">
-                <span class="service-card__price">от 1 800 ₽</span>
-                <span class="service-card__time">45–90 мин</span>
-              </div>
-            </div>
-            <div class="service-card__image">
-              <img src="../images/service-cat.jpg" alt="Стрижка кошки" loading="lazy">
-            </div>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-card__body">
-              <h3>Вычёсывание и удаление колтунов</h3>
-              <p>Вычёсываем подшёрсток и колтуны специальными инструментами, обрабатываем кожу кондиционером. Если колтун не поддаётся, аккуратно срезаем его.</p>
-              <div class="service-card__meta">
-                <span class="service-card__price">от 1 000 ₽</span>
-                <span class="service-card__time">30–90 мин</span>
-              </div>
-            </div>
-            <div class="service-card__image">
-              <img src="../images/service-brushing.png" alt="Вычёсывание шерсти собаки" loading="lazy">
-            </div>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-card__body">
-              <h3>Уход за когтями</h3>
-              <p>Подстригаем когти, снимаем отмершую кожу с подушечек и наносим увлажняющий крем. Инструменты дезинфицируем после каждого питомца.</p>
-              <div class="service-card__meta">
-                <span class="service-card__price">от 500 ₽</span>
-                <span class="service-card__time">15–30 мин</span>
-              </div>
-            </div>
-            <div class="service-card__image">
-              <img src="../images/service-nails.png" alt="Уход за когтями питомца" loading="lazy">
-            </div>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-card__body">
-              <h3>Гигиенический комплекс</h3>
-              <p>Чистим уши и глаза, подстригаем когти, шерсть вокруг лап и под хвостом. Комплекс можно совместить с мытьём или стрижкой.</p>
-              <div class="service-card__meta">
-                <span class="service-card__price">от 1 500 ₽</span>
-                <span class="service-card__time">40–60 мин</span>
-              </div>
-            </div>
-            <div class="service-card__image">
-              <img src="../images/service-hygiene.png" alt="Гигиенический уход за собакой" loading="lazy">
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="prices" id="prices">
-      <div class="container">
-        <div class="section__header section__header--light">
-          <p class="section__label">Прайс-лист</p>
-          <h2 class="section__title">Прозрачные цены без скрытых доплат</h2>
-          <p class="section__subtitle">Стоимость зависит от размера питомца, состояния шерсти и сложности процедуры.</p>
-        </div>
-
-        <div class="prices__tabs" role="tablist" aria-label="Категории услуг">
-          <button class="prices__tab is-active" role="tab" aria-selected="true" aria-controls="price-dogs" id="tab-dogs">Собаки</button>
-          <button class="prices__tab" role="tab" aria-selected="false" aria-controls="price-cats" id="tab-cats">Кошки</button>
-          <button class="prices__tab" role="tab" aria-selected="false" aria-controls="price-complex" id="tab-complex">Комплексы</button>
-        </div>
-
-        <div class="prices__panels">
-          <div class="prices__panel is-active" id="price-dogs" role="tabpanel" aria-labelledby="tab-dogs">
-            <div class="price-table">
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Мытьё и сушка</h4>
-                  <span>Мелкие породы</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 1 200 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Мытьё и сушка</h4>
-                  <span>Средние породы</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 1 800 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Мытьё и сушка</h4>
-                  <span>Крупные породы</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 2 500 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Стрижка собаки</h4>
-                  <span>По породе или по желанию</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 2 000 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Вычёсывание</h4>
-                  <span>Удаление колтунов и подшёрстка</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 1 000 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Уход за когтями</h4>
-                  <span>Подстрижка + обработка подушечек</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 500 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="prices__panel" id="price-cats" role="tabpanel" aria-labelledby="tab-cats" hidden>
-            <div class="price-table">
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Купание кошки</h4>
-                  <span>Шампунь + кондиционер + сушка</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 1 500 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Стрижка кошки</h4>
-                  <span>Гигиеническая или модельная</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 1 800 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Антистресс-груминг</h4>
-                  <span>Для нервных и пожилых кошек</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 2 200 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Вычёсывание шерсти</h4>
-                  <span>Удаление колтунов и линьки</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 1 200 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="prices__panel" id="price-complex" role="tabpanel" aria-labelledby="tab-complex" hidden>
-            <div class="price-table">
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Комплекс «Базовый»</h4>
-                  <span>Мытьё, сушка, уши, когти, гигиена лап</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 2 500 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Комплекс «Полный»</h4>
-                  <span>Стрижка + мытьё + гигиена + уход за шерстью</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 3 900 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-              <div class="price-row">
-                <div class="price-row__info">
-                  <h4>Комплекс «Премиум»</h4>
-                  <span>Всё включено + SPA-уход и ароматерапия</span>
-                </div>
-                <span class="price-row__line" aria-hidden="true"></span>
-                <div class="price-row__value">от 5 500 ₽</div>
-                <a href="#booking" class="btn btn--tiny">Записаться</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="gallery" id="gallery">
-      <div class="container">
-        <div class="section__header">
-          <p class="section__label">Галерея</p>
-          <h2 class="section__title">До и после — результаты, которые говорят сами за себя</h2>
-          <p class="section__subtitle">Нажмите на фото, чтобы увеличить и рассмотреть детали.</p>
-        </div>
-
-        <div class="gallery__grid">
-          <figure class="gallery__item reveal" data-lightbox>
-            <div class="before-after">
-              <img class="before-after__after" src="../images/service-grooming.png" alt="Собака после груминга" loading="lazy">
-              <div class="before-after__overlay" style="--position: 50%;">
-                <img class="before-after__before" src="../images/hero-dog.png" alt="Собака до груминга" loading="lazy">
-              </div>
-              <input type="range" min="0" max="100" value="50" class="before-after__slider" aria-label="Сравнение до и после">
-              <span class="before-after__label before-after__label--before">До</span>
-              <span class="before-after__label before-after__label--after">После</span>
-            </div>
-            <figcaption class="gallery__caption">Золотистый ретривер</figcaption>
-          </figure>
-
-          <figure class="gallery__item reveal" data-lightbox>
-            <div class="before-after">
-              <img class="before-after__after" src="../images/service-bath.png" alt="Собака после мытья и стрижки" loading="lazy">
-              <div class="before-after__overlay" style="--position: 50%;">
-                <img class="before-after__before" src="../images/service-brushing.png" alt="Собака до мытья" loading="lazy">
-              </div>
-              <input type="range" min="0" max="100" value="50" class="before-after__slider" aria-label="Сравнение до и после">
-              <span class="before-after__label before-after__label--before">До</span>
-              <span class="before-after__label before-after__label--after">После</span>
-            </div>
-            <figcaption class="gallery__caption">Весёлый спаниель</figcaption>
-          </figure>
-
-          <figure class="gallery__item reveal" data-lightbox>
-            <div class="before-after">
-              <img class="before-after__after" src="../images/gallery-cat-1.jpg" alt="Кошка после стрижки" loading="lazy">
-              <div class="before-after__overlay" style="--position: 50%;">
-                <img class="before-after__before" src="../images/service-cat.jpg" alt="Кошка до стрижки" loading="lazy">
-              </div>
-              <input type="range" min="0" max="100" value="50" class="before-after__slider" aria-label="Сравнение до и после">
-              <span class="before-after__label before-after__label--before">До</span>
-              <span class="before-after__label before-after__label--after">После</span>
-            </div>
-            <figcaption class="gallery__caption">Британская кошка</figcaption>
-          </figure>
-
-          <figure class="gallery__item reveal" data-lightbox>
-            <div class="before-after">
-              <img class="before-after__after" src="../images/gallery-cat-2.jpg" alt="Кошка после гигиенического ухода" loading="lazy">
-              <div class="before-after__overlay" style="--position: 50%;">
-                <img class="before-after__before" src="../images/service-nails.png" alt="Кошка до ухода" loading="lazy">
-              </div>
-              <input type="range" min="0" max="100" value="50" class="before-after__slider" aria-label="Сравнение до и после">
-              <span class="before-after__label before-after__label--before">До</span>
-              <span class="before-after__label before-after__label--after">После</span>
-            </div>
-            <figcaption class="gallery__caption">Персидская красавица</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="advantages" id="about">
-      <div class="container">
-        <div class="advantages__grid">
-          <div class="advantages__content">
-            <p class="section__label">Почему мы</p>
-            <h2 class="section__title">Салон, где питомцев любят и понимают</h2>
-            <p class="advantages__text">Мы создали пространство, в котором каждому животному уделяют максимум внимания. Никакой спешки, никакой агрессии — только терпение, профессионализм и тёплая атмосфера.</p>
-
-            <ul class="advantages__list">
-              <li class="advantages__item reveal">
-                <div>
-                  <h4>Опытные грумеры</h4>
-                  <p>Команда с ветеринарным и зоопсихологическим образованием.</p>
-                </div>
-              </li>
-              <li class="advantages__item reveal">
-                <div>
-                  <h4>Индивидуальный подход</h4>
-                  <p>Подбираем процедуры под характер, возраст и состояние питомца.</p>
-                </div>
-              </li>
-              <li class="advantages__item reveal">
-                <div>
-                  <h4>Безопасная косметика</h4>
-                  <p>Только гипоаллергенные средства без агрессивных ПАВ и парабенов.</p>
-                </div>
-              </li>
-              <li class="advantages__item reveal">
-                <div>
-                  <h4>Бережное отношение</h4>
-                  <p>Работаем без принуждения, используем техники снижения стресса.</p>
-                </div>
-              </li>
-              <li class="advantages__item reveal">
-                <div>
-                  <h4>Комфортная атмосфера</h4>
-                  <p>Просторные кабинеты, мягкое освещение и отдельная зона ожидания.</p>
-                </div>
-              </li>
-            </ul>
-          </div>
-
-          <div class="advantages__visual reveal">
-            <div class="advantages__image">
-              <img src="../images/service-hygiene.png" alt="Собака в комфортной обстановке салона" loading="lazy">
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="specialists" id="specialists">
-      <div class="container">
-        <div class="section__header">
-          <p class="section__label">Команда</p>
-          <h2 class="section__title">Наши специалисты</h2>
-          <p class="section__subtitle">Профессионалы, которые знают, как найти подход к каждому питомцу.</p>
-        </div>
-
-        <div class="specialists__grid">
-          <article class="specialist-card reveal">
-            <div class="specialist-card__photo">
-              <img src="../images/specialist-anna.jpg" alt="Анна Морозова — главный грумер" loading="lazy">
-            </div>
-            <div class="specialist-card__body">
-              <h3>Анна Морозова</h3>
-              <p class="specialist-card__role">Главный грумер / Основатель</p>
-              <p class="specialist-card__exp">12 лет опыта, сертифицированный мастер по стрижке собак и кошек.</p>
-            </div>
-          </article>
-
-          <article class="specialist-card reveal">
-            <div class="specialist-card__photo">
-              <img src="../images/specialist-ekaterina.jpg" alt="Екатерина Волкова — грумер-кошатник" loading="lazy">
-            </div>
-            <div class="specialist-card__body">
-              <h3>Екатерина Волкова</h3>
-              <p class="specialist-card__role">Грумер-кошатник</p>
-              <p class="specialist-card__exp">8 лет работы с кошками, включая антистресс-груминг пожилых животных.</p>
-            </div>
-          </article>
-
-          <article class="specialist-card reveal">
-            <div class="specialist-card__photo">
-              <img src="../images/specialist-dmitry.jpg" alt="Дмитрий Соколов — грумер по собакам" loading="lazy">
-            </div>
-            <div class="specialist-card__body">
-              <h3>Дмитрий Соколов</h3>
-              <p class="specialist-card__role">Грумер по собакам</p>
-              <p class="specialist-card__exp">Специализация — крупные породы, модельные стрижки и работа со сложным характером.</p>
-            </div>
-          </article>
-
-          <article class="specialist-card reveal">
-            <div class="specialist-card__photo">
-              <img src="../images/specialist-marina.jpg" alt="Марина Козлова — младший грумер" loading="lazy">
-            </div>
-            <div class="specialist-card__body">
-              <h3>Марина Козлова</h3>
-              <p class="specialist-card__role">Младший грумер / SPA-уход</p>
-              <p class="specialist-card__exp">4 года опыта, эксперт по мытью, сушке и уходовым процедурам.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="reviews" id="reviews">
-      <div class="container">
-        <div class="section__header section__header--light">
-          <p class="section__label">Отзывы</p>
-          <h2 class="section__title">Что говорят наши клиенты</h2>
-          <p class="section__subtitle">Истории хозяев, которые доверяют нам своих питомцев.</p>
-        </div>
-
-        <div class="reviews__grid">
-          <article class="review-card reveal">
-            <div class="review-card__header">
-              <div class="review-card__avatar" aria-hidden="true">ОК</div>
-              <div>
-                <h4>Ольга К.</h4>
-                <div class="review-card__stars" aria-label="5 из 5 звёзд">
-                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                </div>
-              </div>
-            </div>
-            <p class="review-card__text">Впервые записались к Анне на стрижку шпица. Результат превзошёл ожидания: ровная стрижка, чистые ушки, коготки. Собака была спокойна и даже рада!</p>
-          </article>
-
-          <article class="review-card reveal">
-            <div class="review-card__header">
-              <div class="review-card__avatar" aria-hidden="true">АМ</div>
-              <div>
-                <h4>Алексей М.</h4>
-                <div class="review-card__stars" aria-label="5 из 5 звёзд">
-                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                </div>
-              </div>
-            </div>
-            <p class="review-card__text">Наш кот никогда не любил процедуры, но Екатерина нашла к нему подход. Стрижка прошла без стресса. Теперь только в Petique.</p>
-          </article>
-
-          <article class="review-card reveal">
-            <div class="review-card__header">
-              <div class="review-card__avatar" aria-hidden="true">ИП</div>
-              <div>
-                <h4>Ирина П.</h4>
-                <div class="review-card__stars" aria-label="5 из 5 звёзд">
-                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                </div>
-              </div>
-            </div>
-            <p class="review-card__text">Прекрасный салон: чисто, уютно, приятный персонал. Делали комплекс для золотистого ретривера — шерсть блестит, запах потрясающий.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="booking" id="booking">
-      <div class="container">
-        <div class="booking__inner">
-          <div class="booking__content">
-            <p class="section__label">Запись</p>
-            <h2 class="section__title">Запишитесь на процедуру</h2>
-            <p class="booking__text">Оставьте заявку, и мы перезвоним вам в ближайшее время, чтобы уточнить детали и подобрать удобное время.</p>
-            <div class="booking__contacts">
-              <a href="tel:+74951234567" class="booking__contact">
-                <span>+7 (495) 123-45-67</span>
-              </a>
-              <p class="booking__contact">
-                <span>Ежедневно 09:00–21:00</span>
-              </p>
-            </div>
-          </div>
-
-          <form class="booking__form form" id="bookingForm" novalidate>
-            <div class="form__row">
-              <label class="form__field">
-                <span>Ваше имя</span>
-                <input type="text" name="clientName" placeholder="Анна" required minlength="2">
-              </label>
-              <label class="form__field">
-                <span>Телефон</span>
-                <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required inputmode="tel">
-              </label>
-            </div>
-            <div class="form__row">
-              <label class="form__field">
-                <span>Кличка питомца</span>
-                <input type="text" name="petName" placeholder="Барсик" required>
-              </label>
-              <label class="form__field">
-                <span>Порода</span>
-                <input type="text" name="breed" placeholder="Британская короткошёрстная">
-              </label>
-            </div>
-            <label class="form__field">
-              <span>Выберите услугу</span>
-              <select name="service" required>
-                <option value="" disabled selected>Услуга</option>
-                <option value="bath">Мытьё и сушка</option>
-                <option value="dog-grooming">Стрижка собаки</option>
-                <option value="cat-grooming">Стрижка кошки</option>
-                <option value="brushing">Вычёсывание и удаление колтунов</option>
-                <option value="nails">Уход за когтями</option>
-                <option value="hygiene">Гигиенический комплекс</option>
-                <option value="complex">Комплексный уход</option>
-              </select>
-            </label>
-            <label class="form__field">
-              <span>Комментарий</span>
-              <textarea name="comment" rows="3" placeholder="Особенности питомца, удобное время, пожелания..."></textarea>
-            </label>
-            <button type="submit" class="btn btn--full" id="submitBtn">Отправить заявку</button>
-            <p class="form__note">Нажимая кнопку, вы соглашаетесь с <a href="#">обработкой персональных данных</a>.</p>
-            <p class="form__success" id="formSuccess" role="status">Спасибо! Заявка отправлена — мы скоро свяжемся с вами.</p>
-            <p class="form__error" id="formError" role="alert">Не удалось отправить заявку. Пожалуйста, позвоните нам напрямую.</p>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <section class="contacts" id="contacts">
-      <div class="container">
-        <div class="contacts__grid">
-          <div class="contacts__info">
-            <p class="section__label">Контакты</p>
-            <h2 class="section__title">Приходите в гости</h2>
-            <address class="contacts__address">
-              <p><strong>Адрес:</strong> г. Москва, ул. Большая Дмитровка, 12</p>
-              <p><strong>Телефон:</strong> <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
-              <p><strong>График работы:</strong> ежедневно 09:00–21:00</p>
-              <p><strong>Email:</strong> <a href="mailto:hello@petique.ru">hello@petique.ru</a></p>
-            </address>
-            <div class="contacts__social">
-              <span class="contacts__social-label">Мы в соцсетях:</span>
-              <a href="#" class="contacts__social-link" aria-label="Instagram">Instagram</a>
-              <a href="#" class="contacts__social-link" aria-label="Telegram">Telegram</a>
-              <a href="#" class="contacts__social-link" aria-label="WhatsApp">WhatsApp</a>
-              <a href="#" class="contacts__social-link" aria-label="ВКонтакте">VK</a>
-            </div>
-          </div>
-          <div class="contacts__map" id="map" aria-label="Карта расположения салона"></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
+<footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
         <a href="#" class="logo logo--light">
@@ -688,12 +111,12 @@
         <p>Премиальный груминг-салон для собак и кошек в Москве.</p>
       </div>
       <nav class="footer__nav" aria-label="Навигация в подвале">
-        <a href="#home">Главная</a>
-        <a href="#services">Услуги</a>
-        <a href="#prices">Цены</a>
-        <a href="#gallery">Галерея</a>
-        <a href="#about">О нас</a>
-        <a href="#contacts">Контакты</a>
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="prices.html">Цены</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
       </nav>
       <div class="footer__contacts">
         <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
@@ -706,8 +129,10 @@
       <a href="#">Политика конфиденциальности</a>
     </div>
   </footer>
+    </div>
+  </div>
 
-  <div class="lightbox" id="lightbox" aria-hidden="true">
+<div class="lightbox" id="lightbox" aria-hidden="true">
     <button class="lightbox__close" aria-label="Закрыть">×</button>
     <img class="lightbox__image" src="" alt="Увеличенное фото">
   </div>

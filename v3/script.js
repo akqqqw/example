@@ -26,6 +26,7 @@
      ========================================= */
   const header = document.getElementById('header');
   function updateHeader() {
+    if (!header) return;
     if (window.scrollY > 20) {
       header.classList.add('is-scrolled');
     } else {

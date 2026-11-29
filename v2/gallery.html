@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея — Petique</title>
+  <meta name="description" content="Petique — премиальный груминг-салон для собак и кошек. Стрижка, мытьё, гигиена, комплексный уход.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='11' cy='13' r='5' fill='%23c17f59'/%3E%3Ccircle cx='21' cy='13' r='5' fill='%23c17f59'/%3E%3Cellipse cx='16' cy='22' rx='9' ry='7' fill='%23c17f59'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a href="index.html" class="sidebar__logo">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="11" cy="13" r="5" fill="currentColor"/>
+          <circle cx="21" cy="13" r="5" fill="currentColor"/>
+          <ellipse cx="16" cy="22" rx="9" ry="7" fill="currentColor"/>
+          <circle cx="13" cy="20" r="1.5" fill="#fff"/>
+          <circle cx="19" cy="20" r="1.5" fill="#fff"/>
+          <ellipse cx="16" cy="24" rx="2" ry="1.5" fill="#fff"/>
+        </svg>
+        <span>Petique</span>
+      </a>
+      <nav class="sidebar__nav" aria-label="Основная навигация">
+          <a href="index.html" class="sidebar__link">Главная</a>
+          <a href="services.html" class="sidebar__link">Услуги</a>
+          <a href="prices.html" class="sidebar__link">Цены</a>
+          <a href="gallery.html" class="sidebar__link is-active">Галерея</a>
+          <a href="about.html" class="sidebar__link">О нас</a>
+          <a href="reviews.html" class="sidebar__link">Отзывы</a>
+          <a href="booking.html" class="sidebar__link">Запись</a>
+          <a href="contacts.html" class="sidebar__link">Контакты</a>
+      </nav>
+      <div class="sidebar__footer">
+        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+        <p>Ежедневно 09:00–21:00</p>
+      </div>
+    </aside>
+    <div class="page">
+      <main>
+<section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__label">Галерея</p>
+          <h2 class="section__title">До и после — результаты, которые говорят сами за себя</h2>
+          <p class="section__subtitle">Нажмите на фото, чтобы увеличить и рассмотреть детали.</p>
+        </div>
+
+        <div class="gallery__grid">
+          <figure class="gallery__item reveal" data-lightbox>
+            <div class="before-after">
+              <img class="before-after__after" src="../images/service-grooming.png" alt="Собака после груминга" loading="lazy">
+              <div class="before-after__overlay" style="--position: 50%;">
+                <img class="before-after__before" src="../images/hero-dog.png" alt="Собака до груминга" loading="lazy">
+              </div>
+              <input type="range" min="0" max="100" value="50" class="before-after__slider" aria-label="Сравнение до и после">
+              <span class="before-after__label before-after__label--before">До</span>
+              <span class="before-after__label before-after__label--after">После</span>
+            </div>
+            <figcaption class="gallery__caption">Золотистый ретривер</figcaption>
+          </figure>
+
+          <figure class="gallery__item reveal" data-lightbox>
+            <div class="before-after">
+              <img class="before-after__after" src="../images/service-bath.png" alt="Собака после мытья и стрижки" loading="lazy">
+              <div class="before-after__overlay" style="--position: 50%;">
+                <img class="before-after__before" src="../images/service-brushing.png" alt="Собака до мытья" loading="lazy">
+              </div>
+              <input type="range" min="0" max="100" value="50" class="before-after__slider" aria-label="Сравнение до и после">
+              <span class="before-after__label before-after__label--before">До</span>
+              <span class="before-after__label before-after__label--after">После</span>
+            </div>
+            <figcaption class="gallery__caption">Весёлый спаниель</figcaption>
+          </figure>
+
+          <figure class="gallery__item reveal" data-lightbox>
+            <div class="before-after">
+              <img class="before-after__after" src="../images/gallery-cat-1.jpg" alt="Кошка после стрижки" loading="lazy">
+              <div class="before-after__overlay" style="--position: 50%;">
+                <img class="before-after__before" src="../images/service-cat.jpg" alt="Кошка до стрижки" loading="lazy">
+              </div>
+              <input type="range" min="0" max="100" value="50" class="before-after__slider" aria-label="Сравнение до и после">
+              <span class="before-after__label before-after__label--before">До</span>
+              <span class="before-after__label before-after__label--after">После</span>
+            </div>
+            <figcaption class="gallery__caption">Британская кошка</figcaption>
+          </figure>
+
+          <figure class="gallery__item reveal" data-lightbox>
+            <div class="before-after">
+              <img class="before-after__after" src="../images/gallery-cat-2.jpg" alt="Кошка после гигиенического ухода" loading="lazy">
+              <div class="before-after__overlay" style="--position: 50%;">
+                <img class="before-after__before" src="../images/service-nails.png" alt="Кошка до ухода" loading="lazy">
+              </div>
+              <input type="range" min="0" max="100" value="50" class="before-after__slider" aria-label="Сравнение до и после">
+              <span class="before-after__label before-after__label--before">До</span>
+              <span class="before-after__label before-after__label--after">После</span>
+            </div>
+            <figcaption class="gallery__caption">Персидская красавица</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+      </main>
+
+<footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--light">
+          <span class="logo__icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="11" cy="13" r="5" fill="currentColor"/>
+              <circle cx="21" cy="13" r="5" fill="currentColor"/>
+              <ellipse cx="16" cy="22" rx="9" ry="7" fill="currentColor"/>
+              <circle cx="13" cy="20" r="1.5" fill="#fff"/>
+              <circle cx="19" cy="20" r="1.5" fill="#fff"/>
+              <ellipse cx="16" cy="24" rx="2" ry="1.5" fill="#fff"/>
+            </svg>
+          </span>
+          <span class="logo__text">Petique</span>
+        </a>
+        <p>Премиальный груминг-салон для собак и кошек в Москве.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="prices.html">Цены</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="footer__contacts">
+        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p>ул. Большая Дмитровка, 12</p>
+        <p>Ежедневно 09:00–21:00</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 Petique. Все права не защищены. Юзайте</p>
+      <a href="#">Политика конфиденциальности</a>
+    </div>
+  </footer>
+    </div>
+  </div>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Закрыть">×</button>
+    <img class="lightbox__image" src="" alt="Увеличенное фото">
+  </div>
+
+  <script src="vendor/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
