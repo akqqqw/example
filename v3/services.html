@@ -27,7 +27,13 @@
         </svg>
         <span>Petique</span>
       </a>
-      <nav class="sidebar__nav" aria-label="Основная навигация">
+      <button class="sidebar__toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="sidebarNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="sidebar__nav" id="sidebarNav" aria-label="Основная навигация">
           <a href="index.html" class="sidebar__link">Главная</a>
           <a href="services.html" class="sidebar__link is-active">Услуги</a>
           <a href="prices.html" class="sidebar__link">Цены</a>

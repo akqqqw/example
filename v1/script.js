@@ -21,6 +21,27 @@
     mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
   }
 
+
+  /* =========================================
+     Sidebar toggle (mobile)
+     ========================================= */
+  const sidebar = document.querySelector('.sidebar');
+  const sidebarToggle = document.querySelector('.sidebar__toggle');
+
+  if (sidebar && sidebarToggle) {
+    sidebarToggle.addEventListener('click', () => {
+      const isOpen = sidebar.classList.toggle('is-open');
+      sidebarToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    sidebar.querySelectorAll('.sidebar__link').forEach(link => {
+      link.addEventListener('click', () => {
+        sidebar.classList.remove('is-open');
+        sidebarToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
   /* =========================================
      Header scroll effect
      ========================================= */

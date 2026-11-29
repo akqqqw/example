@@ -1739,6 +1739,43 @@ address {
   min-height: calc(100vh - 260px);
 }
 
+/* Sidebar toggle (mobile)
+   ========================================= */
+.sidebar__toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+.sidebar__toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.sidebar.is-open .sidebar__toggle span:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.sidebar.is-open .sidebar__toggle span:nth-child(2) {
+  opacity: 0;
+}
+
+.sidebar.is-open .sidebar__toggle span:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
 @media (max-width: 900px) {
   .layout {
     flex-direction: column;
@@ -1749,9 +1786,10 @@ address {
     width: 100%;
     height: auto;
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 20px;
-    padding: 16px 20px;
+    gap: 0;
+    padding: 14px 20px;
     border-right: none;
     border-bottom: 1px solid var(--color-border);
     overflow: visible;
@@ -1763,20 +1801,25 @@ address {
     flex-shrink: 0;
   }
 
-  .sidebar__nav {
-    flex-direction: row;
-    gap: 2px;
-    overflow-x: auto;
-    scrollbar-width: none;
+  .sidebar__toggle {
+    display: flex;
+    margin-left: auto;
   }
 
-  .sidebar__nav::-webkit-scrollbar {
+  .sidebar__nav {
     display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 2px;
+    padding-top: 12px;
+  }
+
+  .sidebar.is-open .sidebar__nav {
+    display: flex;
   }
 
   .sidebar__link {
-    white-space: nowrap;
-    padding: 8px 10px;
+    padding: 10px 12px;
   }
 
   .sidebar__footer {
@@ -1789,5 +1832,72 @@ address {
 
   .page > main {
     min-height: 0;
+  }
+}
+
+/* Mobile refinements
+   ========================================= */
+@media (max-width: 768px) {
+  .hero {
+    padding: 48px 0 64px;
+  }
+
+  .hero__image {
+    height: 300px;
+  }
+
+  .section__header {
+    margin-bottom: 36px;
+  }
+
+  .services,
+  .prices,
+  .gallery,
+  .advantages,
+  .specialists,
+  .reviews,
+  .booking,
+  .contacts {
+    padding: 64px 0 72px;
+  }
+
+  .contacts__map {
+    min-height: 280px;
+  }
+
+  .before-after {
+    aspect-ratio: 3 / 2;
+  }
+
+  .service-card__image,
+  .service-card__image img {
+    min-height: 180px;
+  }
+
+  .specialist-card__photo img {
+    height: 260px;
+  }
+
+  .footer {
+    padding: 18px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__image {
+    height: 240px;
+  }
+
+  .service-card__image,
+  .service-card__image img {
+    min-height: 160px;
+  }
+
+  .section__title {
+    font-size: 1.7rem;
+  }
+
+  .btn {
+    padding: 14px 24px;
   }
 }
