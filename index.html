@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Petique — выберите дизайн сайта груминг-салона">
+  <title>Petique — Выберите версию сайта</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f7f7f8;
+      --text: #1a1a1a;
+      --muted: #6b7280;
+      --card: #ffffff;
+      --border: rgba(0, 0, 0, 0.08);
+      --accent: #c17f59;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .logo__icon {
+      width: 32px;
+      height: 32px;
+      color: var(--accent);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 24px 80px;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 640px;
+      margin-bottom: 56px;
+    }
+
+    .intro h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      line-height: 1.1;
+      margin: 0 0 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .intro p {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .versions {
+      width: 100%;
+      max-width: 1120px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .version-card {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .version-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: var(--stripe);
+    }
+
+    .version-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.08);
+      border-color: rgba(0, 0, 0, 0.14);
+    }
+
+    .version-card__badge {
+      display: inline-flex;
+      align-self: flex-start;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      margin-bottom: 20px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+    }
+
+    .version-card h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin: 0 0 12px;
+    }
+
+    .version-card__desc {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+      flex: 1;
+    }
+
+    .version-card__preview {
+      aspect-ratio: 4 / 3;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 24px;
+      border: 1px solid var(--border);
+      background: var(--preview-bg);
+      position: relative;
+    }
+
+    .version-card__preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .version-card:hover .version-card__preview img {
+      transform: scale(1.03);
+    }
+
+    .version-card__btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 24px;
+      font-size: 15px;
+      font-weight: 600;
+      border-radius: 12px;
+      background: var(--btn-bg);
+      color: var(--btn-text);
+      transition: filter 0.2s ease;
+    }
+
+    .version-card:hover .version-card__btn {
+      filter: brightness(1.05);
+    }
+
+    .version-card--v1 {
+      --stripe: linear-gradient(90deg, #c17f59, #b86b52);
+      --badge-bg: rgba(193, 127, 89, 0.12);
+      --badge-text: #a05a3a;
+      --preview-bg: #f9f6f2;
+      --btn-bg: linear-gradient(135deg, #c17f59 0%, #b86b52 100%);
+      --btn-text: #fff;
+    }
+
+    .version-card--v2 {
+      --stripe: linear-gradient(90deg, #111827, #4b5563);
+      --badge-bg: rgba(17, 24, 39, 0.08);
+      --badge-text: #374151;
+      --preview-bg: #f3f4f6;
+      --btn-bg: #111827;
+      --btn-text: #fff;
+    }
+
+    .version-card--v3 {
+      --stripe: linear-gradient(90deg, #f472b6, #a78bfa);
+      --badge-bg: rgba(244, 114, 182, 0.14);
+      --badge-text: #be185d;
+      --preview-bg: #fff0f7;
+      --btn-bg: linear-gradient(135deg, #f472b6 0%, #a78bfa 100%);
+      --btn-text: #fff;
+    }
+
+    footer {
+      padding: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 900px) {
+      .versions {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+      }
+
+      .version-card {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0 24px;
+      }
+
+      .version-card__preview {
+        width: 120px;
+        aspect-ratio: 1 / 1;
+        margin: 0 0 20px 0;
+        flex-shrink: 0;
+      }
+
+      .version-card__content {
+        flex: 1;
+        min-width: 180px;
+      }
+
+      .version-card__btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <svg class="logo__icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="11" cy="13" r="5" fill="currentColor"/>
+        <circle cx="21" cy="13" r="5" fill="currentColor"/>
+        <ellipse cx="16" cy="22" rx="9" ry="7" fill="currentColor"/>
+        <circle cx="13" cy="20" r="1.5" fill="#fff"/>
+        <circle cx="19" cy="20" r="1.5" fill="#fff"/>
+        <ellipse cx="16" cy="24" rx="2" ry="1.5" fill="#fff"/>
+      </svg>
+      Petique
+    </div>
+  </header>
+
+  <main>
+    <div class="intro">
+      <h1>Выберите дизайн сайта</h1>
+      <p>Один груминг-салон — три визуальных решения. Откройте версию, которая подходит под ваш стиль.</p>
+    </div>
+
+    <div class="versions">
+      <a class="version-card version-card--v1" href="v1/index.html">
+        <div class="version-card__preview">
+          <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600&q=80" alt="Превью премиальной версии">
+        </div>
+        <div class="version-card__content">
+          <span class="version-card__badge">Версия 1</span>
+          <h2>Premium Pet Care</h2>
+          <p class="version-card__desc">Тёплая кремовая палитра, элегантные шрифты и мягкие формы. Для премиального позиционирования.</p>
+        </div>
+        <span class="version-card__btn">Открыть версию →</span>
+      </a>
+
+      <a class="version-card version-card--v2" href="v2/index.html">
+        <div class="version-card__preview">
+          <img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=600&q=80" alt="Превью минималистичной версии">
+        </div>
+        <div class="version-card__content">
+          <span class="version-card__badge">Версия 2</span>
+          <h2>Modern Minimal</h2>
+          <p class="version-card__desc">Чистая типографика, чёрно-белая гамма и много воздуха. Для современного городского бренда.</p>
+        </div>
+        <span class="version-card__btn">Открыть версию →</span>
+      </a>
+
+      <a class="version-card version-card--v3" href="v3/index.html">
+        <div class="version-card__preview">
+          <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&q=80" alt="Превью игривой версии">
+        </div>
+        <div class="version-card__content">
+          <span class="version-card__badge">Версия 3</span>
+          <h2>Playful & Cute</h2>
+          <p class="version-card__desc">Яркие пастельные цвета, округлые элементы и дружелюбный характер. Для семейной аудитории.</p>
+        </div>
+        <span class="version-card__btn">Открыть версию →</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    Petique — демо версий сайта груминг-салона
+  </footer>
+</body>
+</html>
