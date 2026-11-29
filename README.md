@@ -37,9 +37,7 @@ python3 -m http.server 8080
 
 ```
 pet-grooming/
-├── index.html          # Страница выбора версии дизайна
-├── styles.css          # Стили страницы выбора
-├── script.js           # Скрипты страницы выбора
+├── index.html          # Страница выбора версии дизайна (стили и скрипты встроены)
 ├── v1/                 # Premium Pet Care
 │   ├── index.html
 │   ├── styles.css
