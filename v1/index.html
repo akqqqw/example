@@ -3,10 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Petique — премиальный груминг-салон для собак и кошек. Стрижка, мытьё, гигиена, комплексный уход.">
-  <title>Petique — Premium Pet Care</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>Petique</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐾%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="vendor/leaflet.css">
@@ -68,9 +66,8 @@
       <div class="hero__bg" aria-hidden="true"></div>
       <div class="container hero__inner">
         <div class="hero__content">
-          <p class="hero__label">Премиальный груминг в Москве</p>
           <h1 class="hero__title">Красота и&nbsp;забота в&nbsp;каждой детали</h1>
-          <p class="hero__text">Индивидуальный подход, безопасная косметика и бережные руки грумеров — ваш питомец заслуживает лучшего.</p>
+          <p class="hero__text">Безопасная косметика, индивидуальный подход и грумеры, которые не торопятся.</p>
           <div class="hero__actions">
             <a href="#booking" class="btn">Записаться на процедуру</a>
             <a href="#services" class="btn btn--outline">Наши услуги</a>
@@ -116,16 +113,12 @@
     <section class="services" id="services">
       <div class="container">
         <div class="section__header">
-          <p class="section__label">Услуги</p>
-          <h2 class="section__title">Забота, которая подходит именно вашему питомцу</h2>
-          <p class="section__subtitle">От комплексного ухода до отдельных процедур — всё для здоровья и красоты шерсти, кожи и когтей.</p>
+          <h2 class="section__title">Услуги под вашего питомца</h2>
+          <p class="section__subtitle">Комплексный уход и отдельные процедуры для шерсти, кожи и когтей.</p>
         </div>
 
         <div class="services__grid">
           <article class="service-card reveal">
-            <div class="service-card__image">
-              <img src="../images/service-bath.svg" alt="Собака в ванне — мытьё и сушка" loading="lazy">
-            </div>
             <div class="service-card__body">
               <h3>Мытьё и сушка</h3>
               <p>Деликатное очищение шерсти и кожи подходящим шампунем, кондиционирование и бережная сушка феном.</p>
@@ -134,12 +127,12 @@
                 <span class="service-card__time">30–60 мин</span>
               </div>
             </div>
+            <div class="service-card__image">
+              <img src="../images/service-bath.svg" alt="Собака в ванне — мытьё и сушка" loading="lazy">
+            </div>
           </article>
 
           <article class="service-card reveal">
-            <div class="service-card__image">
-              <img src="../images/service-grooming.svg" alt="Стрижка собаки" loading="lazy">
-            </div>
             <div class="service-card__body">
               <h3>Стрижка собак</h3>
               <p>Модельная или гигиеническая стрижка с учётом породы, типа шерсти и пожеланий хозяина.</p>
@@ -148,12 +141,12 @@
                 <span class="service-card__time">60–120 мин</span>
               </div>
             </div>
+            <div class="service-card__image">
+              <img src="../images/service-grooming.svg" alt="Стрижка собаки" loading="lazy">
+            </div>
           </article>
 
           <article class="service-card reveal">
-            <div class="service-card__image">
-              <img src="../images/service-cat.svg" alt="Стрижка кошки" loading="lazy">
-            </div>
             <div class="service-card__body">
               <h3>Стрижка кошек</h3>
               <p>Аккуратная стрижка когтей, подушечек и шерсти для длинношёрстных и короткошёрстных пород.</p>
@@ -162,12 +155,12 @@
                 <span class="service-card__time">45–90 мин</span>
               </div>
             </div>
+            <div class="service-card__image">
+              <img src="../images/service-cat.svg" alt="Стрижка кошки" loading="lazy">
+            </div>
           </article>
 
           <article class="service-card reveal">
-            <div class="service-card__image">
-              <img src="../images/service-brushing.svg" alt="Вычёсывание шерсти собаки" loading="lazy">
-            </div>
             <div class="service-card__body">
               <h3>Вычёсывание и удаление колтунов</h3>
               <p>Антистатическое вычёсывание, распутывание колтунов без боли и обработка подшёрстка.</p>
@@ -176,12 +169,12 @@
                 <span class="service-card__time">30–90 мин</span>
               </div>
             </div>
+            <div class="service-card__image">
+              <img src="../images/service-brushing.svg" alt="Вычёсывание шерсти собаки" loading="lazy">
+            </div>
           </article>
 
           <article class="service-card reveal">
-            <div class="service-card__image">
-              <img src="../images/service-nails.svg" alt="Уход за когтями питомца" loading="lazy">
-            </div>
             <div class="service-card__body">
               <h3>Уход за когтями</h3>
               <p>Безопасная подстрижка когтей, обработка подушечек и удаление отмершей кожи.</p>
@@ -190,12 +183,12 @@
                 <span class="service-card__time">15–30 мин</span>
               </div>
             </div>
+            <div class="service-card__image">
+              <img src="../images/service-nails.svg" alt="Уход за когтями питомца" loading="lazy">
+            </div>
           </article>
 
           <article class="service-card reveal">
-            <div class="service-card__image">
-              <img src="../images/service-hygiene.svg" alt="Гигиенический уход за собакой" loading="lazy">
-            </div>
             <div class="service-card__body">
               <h3>Гигиенический комплекс</h3>
               <p>Чистка ушей, обработка глаз, стрижка когтей, подстрижка в области лап и подхвоста.</p>
@@ -203,6 +196,9 @@
                 <span class="service-card__price">от 1 500 ₽</span>
                 <span class="service-card__time">40–60 мин</span>
               </div>
+            </div>
+            <div class="service-card__image">
+              <img src="../images/service-hygiene.svg" alt="Гигиенический уход за собакой" loading="lazy">
             </div>
           </article>
         </div>
@@ -212,7 +208,6 @@
     <section class="prices" id="prices">
       <div class="container">
         <div class="section__header section__header--light">
-          <p class="section__label">Прайс-лист</p>
           <h2 class="section__title">Прозрачные цены без скрытых доплат</h2>
           <p class="section__subtitle">Стоимость зависит от размера питомца, состояния шерсти и сложности процедуры.</p>
         </div>
@@ -362,9 +357,7 @@
     <section class="gallery" id="gallery">
       <div class="container">
         <div class="section__header">
-          <p class="section__label">Галерея</p>
-          <h2 class="section__title">До и после — результаты, которые говорят сами за себя</h2>
-          <p class="section__subtitle">Нажмите на фото, чтобы увеличить и рассмотреть детали.</p>
+          <h2 class="section__title">До и после</h2>
         </div>
 
         <div class="gallery__grid">
@@ -427,9 +420,8 @@
       <div class="container">
         <div class="advantages__grid">
           <div class="advantages__content">
-            <p class="section__label">Почему мы</p>
             <h2 class="section__title">Салон, где питомцев любят и понимают</h2>
-            <p class="advantages__text">Мы создали пространство, в котором каждому животному уделяют максимум внимания. Никакой спешки, никакой агрессии — только терпение, профессионализм и тёплая атмосфера.</p>
+            <p class="advantages__text">В нашем салоне нет спешки и принуждения. Грумеры работают спокойно, а питомцы уходят довольными.</p>
 
             <ul class="advantages__list">
               <li class="advantages__item reveal">
@@ -496,9 +488,8 @@
     <section class="specialists" id="specialists">
       <div class="container">
         <div class="section__header">
-          <p class="section__label">Команда</p>
           <h2 class="section__title">Наши специалисты</h2>
-          <p class="section__subtitle">Профессионалы, которые знают, как найти подход к каждому питомцу.</p>
+          <p class="section__subtitle">Грумеры, которые находят подход к каждому питомцу.</p>
         </div>
 
         <div class="specialists__grid">
@@ -531,7 +522,7 @@
             <div class="specialist-card__body">
               <h3>Дмитрий Соколов</h3>
               <p class="specialist-card__role">Грумер по собакам</p>
-              <p class="specialist-card__exp">Специализация — крупные породы, модельные стрижки и работа со сложным характером.</p>
+              <p class="specialist-card__exp">Специализация: крупные породы, модельные стрижки и работа со сложным характером.</p>
             </div>
           </article>
 
@@ -552,7 +543,6 @@
     <section class="reviews" id="reviews">
       <div class="container">
         <div class="section__header section__header--light">
-          <p class="section__label">Отзывы</p>
           <h2 class="section__title">Что говорят наши клиенты</h2>
           <p class="section__subtitle">Истории хозяев, которые доверяют нам своих питомцев.</p>
         </div>
@@ -594,7 +584,7 @@
                 </div>
               </div>
             </div>
-            <p class="review-card__text">Прекрасный салон: чисто, уютно, приятный персонал. Делали комплекс для золотистого ретривера — шерсть блестит, запах потрясающий.</p>
+            <p class="review-card__text">Прекрасный салон: чисто, уютно, приятный персонал. Делали комплекс для золотистого ретривера. Шерсть блестит, запах потрясающий.</p>
           </article>
         </div>
       </div>
@@ -604,9 +594,8 @@
       <div class="container">
         <div class="booking__inner">
           <div class="booking__content">
-            <p class="section__label">Запись</p>
             <h2 class="section__title">Запишитесь на процедуру</h2>
-            <p class="booking__text">Оставьте заявку, и мы перезвоним вам в ближайшее время, чтобы уточнить детали и подобрать удобное время.</p>
+            <p class="booking__text">Мы перезвоним, чтобы уточнить детали и выбрать время.</p>
             <div class="booking__contacts">
               <a href="tel:+74951234567" class="booking__contact">
                 <span class="booking__contact-icon" aria-hidden="true">✆</span>
@@ -659,7 +648,7 @@
             </label>
             <button type="submit" class="btn btn--full" id="submitBtn">Отправить заявку</button>
             <p class="form__note">Нажимая кнопку, вы соглашаетесь с <a href="#">обработкой персональных данных</a>.</p>
-            <p class="form__success" id="formSuccess" role="status">Спасибо! Заявка отправлена — мы скоро свяжемся с вами.</p>
+            <p class="form__success" id="formSuccess" role="status">Спасибо! Заявка отправлена. Мы скоро свяжемся с вами.</p>
             <p class="form__error" id="formError" role="alert">Не удалось отправить заявку. Пожалуйста, позвоните нам напрямую.</p>
           </form>
         </div>
@@ -670,7 +659,6 @@
       <div class="container">
         <div class="contacts__grid">
           <div class="contacts__info">
-            <p class="section__label">Контакты</p>
             <h2 class="section__title">Приходите в гости</h2>
             <address class="contacts__address">
               <p><strong>Адрес:</strong> г. Москва, ул. Большая Дмитровка, 12</p>
