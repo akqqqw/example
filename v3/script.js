@@ -123,10 +123,9 @@
      ========================================= */
   document.querySelectorAll('.before-after').forEach(wrapper => {
     const slider = wrapper.querySelector('.before-after__slider');
-    const overlay = wrapper.querySelector('.before-after__overlay');
 
     function updatePosition(value) {
-      overlay.style.setProperty('--position', value + '%');
+      wrapper.style.setProperty('--position', value + '%');
     }
 
     slider.addEventListener('input', () => updatePosition(slider.value));
