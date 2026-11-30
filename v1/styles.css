@@ -1847,6 +1847,7 @@ address {
 @media (max-width: 480px) {
   .hero__image {
     height: 240px;
+    width: 250px;
   }
 
   .service-card__image,
