@@ -59,6 +59,7 @@ body {
   background-color: var(--color-cream);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  cursor: url(".../images/cursor.svg") 4 12;
 }
 
 img {
