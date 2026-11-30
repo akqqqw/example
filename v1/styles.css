@@ -1350,11 +1350,21 @@ address {
 }
 
 .contacts__map {
+  position: relative;
   min-height: 420px;
   border-radius: var(--radius-md);
   overflow: hidden;
   box-shadow: var(--shadow-md);
   background: var(--color-latte);
+}
+
+.contacts__map img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 /* Lightbox

@@ -9,8 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='11' cy='13' r='5' fill='%23c17f59'/%3E%3Ccircle cx='21' cy='13' r='5' fill='%23c17f59'/%3E%3Cellipse cx='16' cy='22' rx='9' ry='7' fill='%23c17f59'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="vendor/leaflet.css">
-  <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css">
 
 </head>
 <body>
@@ -70,7 +69,9 @@
               <a href="#" class="contacts__social-link" aria-label="ВКонтакте">VK</a>
             </div>
           </div>
-          <div class="contacts__map" id="map" aria-label="Карта расположения салона"></div>
+          <div class="contacts__map">
+            <img src="../images/map.png" alt="Карта расположения груминг-салона Petique на улице Большая Дмитровка, 12" loading="lazy">
+          </div>
         </div>
       </div>
     </section>
@@ -83,7 +84,6 @@
     <img class="lightbox__image" src="" alt="Увеличенное фото">
   </div>
 
-  <script src="vendor/leaflet.js"></script>
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

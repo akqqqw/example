@@ -262,19 +262,4 @@
     });
   }
 
-  /* =========================================
-     Leaflet map
-     ========================================= */
-  const mapContainer = document.getElementById('map');
-  if (mapContainer && typeof L !== 'undefined') {
-    const coords = [55.7614, 37.6123];
-    const map = L.map(mapContainer).setView(coords, 15);
-
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
-    }).addTo(map);
-
-    const marker = L.marker(coords).addTo(map);
-    marker.bindPopup('<b>Petique</b><br>ул. Большая Дмитровка, 12').openPopup();
-  }
 })();
