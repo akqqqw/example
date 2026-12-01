@@ -2330,3 +2330,14 @@ address {
     margin-top: 0;
   }
 }
+
+/* Fix service detail content stacking
+   ========================================= */
+.service-detail__content {
+  display: block;
+}
+
+.service-detail__content > * {
+  margin-left: 0;
+  margin-right: 0;
+}
