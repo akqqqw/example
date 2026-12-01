@@ -3,260 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Petique — макет сайта груминг-салона">
-  <title>Petique</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #f7f7f8;
-      --text: #1a1a1a;
-      --muted: #6b7280;
-      --card: #ffffff;
-      --border: rgba(0, 0, 0, 0.08);
-      --accent: #c17f59;
-    }
+  <title>Анна Морозова — грумер для собак и кошек</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='11' cy='13' r='5' fill='%23c17f59'/%3E%3Ccircle cx='21' cy='13' r='5' fill='%23c17f59'/%3E%3Cellipse cx='16' cy='22' rx='9' ry='7' fill='%23c17f59'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
 
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      display: flex;
-      flex-direction: column;
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    header {
-      padding: 28px 24px;
-      text-align: center;
-    }
-
-    .logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.4rem;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .logo__icon {
-      width: 30px;
-      height: 30px;
-      color: var(--accent);
-    }
-
-    main {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px 24px 64px;
-    }
-
-    .versions {
-      width: 100%;
-      max-width: 720px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .version-card {
-      position: relative;
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      padding: 20px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      text-decoration: none;
-      color: inherit;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-      overflow: hidden;
-    }
-
-    .version-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.08);
-      border-color: rgba(0, 0, 0, 0.14);
-    }
-
-    .version-card__preview {
-      flex-shrink: 0;
-      width: 140px;
-      height: 140px;
-      border-radius: 16px;
-      overflow: hidden;
-      background: var(--preview-bg);
-      border: 1px solid var(--border);
-    }
-
-    .version-card__preview img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.35s ease;
-    }
-
-    .version-card:hover .version-card__preview img {
-      transform: scale(1.05);
-    }
-
-    .version-card__content {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .version-card__badge {
-      display: inline-block;
-      padding: 5px 10px;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      border-radius: 999px;
-      margin-bottom: 10px;
-      background: var(--badge-bg);
-      color: var(--badge-text);
-    }
-
-    .version-card h2 {
-      font-size: 1.35rem;
-      font-weight: 700;
-      margin: 0 0 8px;
-      letter-spacing: -0.01em;
-    }
-
-    .version-card__desc {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin: 0 0 18px;
-    }
-
-    .version-card__btn {
-      display: inline-flex;
-      align-items: center;
-      padding: 10px 18px;
-      font-size: 14px;
-      font-weight: 600;
-      border-radius: 10px;
-      background: var(--btn-bg);
-      color: var(--btn-text);
-      transition: filter 0.2s ease;
-    }
-
-    .version-card:hover .version-card__btn {
-      filter: brightness(1.05);
-    }
-
-    .version-card--v1 {
-      --preview-bg: #f9f6f2;
-      --badge-bg: rgba(193, 127, 89, 0.12);
-      --badge-text: #a05a3a;
-      --btn-bg: linear-gradient(135deg, #c17f59 0%, #b86b52 100%);
-      --btn-text: #fff;
-    }
-
-    .version-card--v2 {
-      --preview-bg: #f3f4f6;
-      --badge-bg: rgba(17, 24, 39, 0.08);
-      --badge-text: #374151;
-      --btn-bg: #111827;
-      --btn-text: #fff;
-    }
-
-    .version-card--v3 {
-      --preview-bg: #fff0f7;
-      --badge-bg: rgba(244, 114, 182, 0.14);
-      --badge-text: #be185d;
-      --btn-bg: linear-gradient(135deg, #f472b6 0%, #a78bfa 100%);
-      --btn-text: #fff;
-    }
-
-    @media (max-width: 560px) {
-      .version-card {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 16px;
-      }
-
-      .version-card__preview {
-        width: 100%;
-        height: 180px;
-      }
-
-      .version-card__btn {
-        width: 100%;
-        justify-content: center;
-      }
-    }
-  </style>
 </head>
 <body>
-  <header>
-    <div class="logo">
-      <svg class="logo__icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="11" cy="13" r="5" fill="currentColor"/>
-        <circle cx="21" cy="13" r="5" fill="currentColor"/>
-        <ellipse cx="16" cy="22" rx="9" ry="7" fill="currentColor"/>
-        <circle cx="13" cy="20" r="1.5" fill="#fff"/>
-        <circle cx="19" cy="20" r="1.5" fill="#fff"/>
-        <ellipse cx="16" cy="24" rx="2" ry="1.5" fill="#fff"/>
-      </svg>
-      Petique
-    </div>
-  </header>
-
-  <main>
-    <div class="versions">
-      <a class="version-card version-card--v1" href="v1/index.html">
-        <div class="version-card__preview">
-          <img src="./images/hero-dog.png" alt="">
-        </div>
-        <div class="version-card__content">
-          <span class="version-card__badge">Версия 1</span>
-          <h2>Premium Pet Care</h2>
-          <p class="version-card__desc">Тёплая кремовая палитра, элегантные шрифты и мягкие формы.</p>
-          <span class="version-card__btn">Открыть</span>
-        </div>
+  <div class="layout">
+    <aside class="sidebar">
+      <a href="index.html" class="sidebar__logo">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="11" cy="13" r="5" fill="currentColor"/>
+          <circle cx="21" cy="13" r="5" fill="currentColor"/>
+          <ellipse cx="16" cy="22" rx="9" ry="7" fill="currentColor"/>
+          <circle cx="13" cy="20" r="1.5" fill="#fff"/>
+          <circle cx="19" cy="20" r="1.5" fill="#fff"/>
+          <ellipse cx="16" cy="24" rx="2" ry="1.5" fill="#fff"/>
+        </svg>
+        <span>Анна Морозова</span>
       </a>
+      <button class="sidebar__toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="sidebarNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-      <a class="version-card version-card--v2" href="v2/index.html">
-        <div class="version-card__preview">
-          <img src="./images/service-grooming.png" alt="">
+      <nav class="sidebar__nav" id="sidebarNav" aria-label="Основная навигация">
+          <a href="index.html" class="sidebar__link is-active">Главная</a>
+          <a href="services.html" class="sidebar__link">Услуги</a>
+          <a href="prices.html" class="sidebar__link">Цены</a>
+          <a href="gallery.html" class="sidebar__link">Галерея</a>
+          <a href="about.html" class="sidebar__link">Обо мне</a>
+          <a href="reviews.html" class="sidebar__link">Отзывы</a>
+          <a href="booking.html" class="sidebar__link">Запись</a>
+          <a href="contacts.html" class="sidebar__link">Контакты</a>
+      </nav>
+      <div class="sidebar__footer">
+        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+        <p>Ежедневно 09:00–21:00</p>
+      </div>
+    </aside>
+    <div class="page">
+      <main>
+<section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Красота и&nbsp;забота в&nbsp;каждой детали</h1>
+          <p class="hero__text">Меня зовут Анна Морозова. 12 лет стригу собак и кошек, работаю без спешки и принуждения.</p>
+          <div class="hero__actions">
+            <a href="booking.html" class="btn">Записаться на процедуру</a>
+            <a href="services.html" class="btn btn--outline">Услуги</a>
+          </div>
+          <div class="hero__badges">
+            <div class="hero__badge">
+              <strong>12</strong>
+              <span>лет опыта</span>
+            </div>
+            <div class="hero__badge">
+              <strong>15 000+</strong>
+              <span>питомцев</span>
+            </div>
+            <div class="hero__badge">
+              <strong>4.9</strong>
+              <span>рейтинг на Яндексе</span>
+            </div>
+          </div>
         </div>
-        <div class="version-card__content">
-          <span class="version-card__badge">Версия 2</span>
-          <h2>Modern Minimal</h2>
-          <p class="version-card__desc">Чистая типографика, чёрно-белая гамма и много воздуха.</p>
-          <span class="version-card__btn">Открыть</span>
+        <div class="hero__visual">
+          <div class="hero__image-wrapper">
+            <img src="images/anna.jpg" alt="Анна Морозова — грумер для собак и кошек" class="hero__image" loading="eager">
+            <div class="hero__image-shape" aria-hidden="true"></div>
+          </div>
+          <div class="floating-card floating-card--top">
+            <div>
+              <strong>Гипоаллергенная косметика</strong>
+              <span>Только проверенные бренды</span>
+            </div>
+          </div>
+          <div class="floating-card floating-card--bottom">
+            <div>
+              <strong>Бережное обращение</strong>
+              <span>Без стресса для животных</span>
+            </div>
+          </div>
         </div>
-      </a>
+      </div>
+    </section>
+      </main>
+</div>
+  </div>
 
-      <a class="version-card version-card--v3" href="v3/index.html">
-        <div class="version-card__preview">
-          <img src="./images/service-cat.jpg" alt="">
-        </div>
-        <div class="version-card__content">
-          <span class="version-card__badge">Версия 3</span>
-          <h2>Playful & Cute</h2>
-          <p class="version-card__desc">Яркие пастельные цвета, округлые элементы и дружелюбный характер.</p>
-          <span class="version-card__btn">Открыть</span>
-        </div>
-      </a>
-    </div>
-  </main>
+<div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Закрыть">×</button>
+    <img class="lightbox__image" src="" alt="Увеличенное фото">
+  </div>
+
+<script src="script.js"></script>
 </body>
 </html>

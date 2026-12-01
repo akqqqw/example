@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Стрижка кошек — Анна Морозова</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='11' cy='13' r='5' fill='%23c17f59'/%3E%3Ccircle cx='21' cy='13' r='5' fill='%23c17f59'/%3E%3Cellipse cx='16' cy='22' rx='9' ry='7' fill='%23c17f59'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a href="index.html" class="sidebar__logo">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="11" cy="13" r="5" fill="currentColor"/>
+          <circle cx="21" cy="13" r="5" fill="currentColor"/>
+          <ellipse cx="16" cy="22" rx="9" ry="7" fill="currentColor"/>
+          <circle cx="13" cy="20" r="1.5" fill="#fff"/>
+          <circle cx="19" cy="20" r="1.5" fill="#fff"/>
+          <ellipse cx="16" cy="24" rx="2" ry="1.5" fill="#fff"/>
+        </svg>
+        <span>Анна Морозова</span>
+      </a>
+      <button class="sidebar__toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="sidebarNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="sidebar__nav" id="sidebarNav" aria-label="Основная навигация">
+        <a href="index.html" class="sidebar__link">Главная</a>
+        <a href="services.html" class="sidebar__link is-active">Услуги</a>
+        <a href="prices.html" class="sidebar__link">Цены</a>
+        <a href="gallery.html" class="sidebar__link">Галерея</a>
+        <a href="about.html" class="sidebar__link">Обо мне</a>
+        <a href="reviews.html" class="sidebar__link">Отзывы</a>
+        <a href="booking.html" class="sidebar__link">Запись</a>
+        <a href="contacts.html" class="sidebar__link">Контакты</a>
+      </nav>
+      <div class="sidebar__footer">
+        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+        <p>Ежедневно 09:00–21:00</p>
+      </div>
+    </aside>
+    <div class="page">
+      <main>
+        <section class="service-detail">
+          <div class="container">
+            <div class="service-detail__grid">
+              <div class="service-detail__content">
+                <h1 class="section__title">Стрижка кошек</h1>
+                <p class="service-detail__lead">Стригу длинношёрстных и короткошёрстных кошек, обрабатываю подушечки и когти. Работаю без принуждения, с перерывами на отдых.</p>
+                <ul class="service-detail__list">
+                  <li>Стрижка под ваши пожелания</li>
+                  <li>Обработка подушечек и когтей</li>
+                  <li>Перерывы на отдых</li>
+                  <li>Работа без принуждения</li>
+                </ul>
+                <div class="service-detail__meta">
+                  <span class="service-card__price">от 1 800 ₽</span>
+                  <span class="service-card__time">45–90 мин</span>
+                </div>
+                <a href="booking.html" class="btn">Записаться</a>
+              </div>
+              <div class="service-detail__image">
+                <img src="images/service-cat.jpg" alt="Стрижка кошек" loading="eager">
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
